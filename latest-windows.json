@@ -1,0 +1,15 @@
+{
+  "assets": {
+    "windows": {
+      "sha256": "0a9a8f8fe462b24bcb76801a6693a756b8efd4efa5588d23ea85e96b06f93abf",
+      "size": 27946528,
+      "url": "https://github.com/elithedude/pspvault-updates/releases/download/windows-v0.3.0/PSPVault-Windows-0.3.0.exe"
+    }
+  },
+  "downloads": {
+    "windows": "https://github.com/elithedude/pspvault-updates/releases/download/windows-v0.3.0/PSPVault-Windows-0.3.0.exe"
+  },
+  "minimum_supported_version": "0.3.0",
+  "notes": "PSP Vault update. Includes improvements to reliability, workspaces and engineering file management.",
+  "version": "0.3.0"
+}
