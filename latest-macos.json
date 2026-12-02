@@ -1,0 +1,21 @@
+{
+  "assets": {
+    "macos_apple_silicon": {
+      "sha256": "2fe98f519cf24d80c8d97402190bd555eb1c429e47ee25495361aa81a59ddae7",
+      "size": 25080519,
+      "url": "https://github.com/elithedude/pspvault-updates/releases/download/macos-v0.3.0/PSPVault-macOS-Apple-Silicon-0.3.0.zip"
+    },
+    "macos_intel": {
+      "sha256": "a1570b2b896bbfe41751448236ae7cd50e5f6ee56cb60ba9bd4e8d0fb737c4b9",
+      "size": 26667644,
+      "url": "https://github.com/elithedude/pspvault-updates/releases/download/macos-v0.3.0/PSPVault-macOS-Intel-0.3.0.zip"
+    }
+  },
+  "downloads": {
+    "macos_apple_silicon": "https://github.com/elithedude/pspvault-updates/releases/download/macos-v0.3.0/PSPVault-macOS-Apple-Silicon-0.3.0.zip",
+    "macos_intel": "https://github.com/elithedude/pspvault-updates/releases/download/macos-v0.3.0/PSPVault-macOS-Intel-0.3.0.zip"
+  },
+  "minimum_supported_version": "0.3.0",
+  "notes": "PSP Vault update. Includes improvements to reliability, workspaces and engineering file management.",
+  "version": "0.3.0"
+}
